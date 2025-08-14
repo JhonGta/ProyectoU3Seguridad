@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plataforma Web Segura</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Plataforma Web Segura</h1>
+    <form id="login-form">
+      <input type="text" id="username" placeholder="Usuario" required />
+      <input type="password" id="password" placeholder="Contraseña" required />
+      <div id="captcha-container"></div>
+      <button type="submit">Iniciar sesión</button>
+    </form>
+    <form id="2fa-form" style="display:none;">
+      <input type="text" id="2fa-token" placeholder="Código 2FA" required />
+      <button type="submit">Verificar 2FA</button>
+    </form>
+    <div id="message"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
